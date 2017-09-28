@@ -15,7 +15,7 @@ It appears the maintainer has abandoned the project, and attempted communication
 
 ## Will the fork maintain compatibility with guava-retrying?
 
-I do not intent to repackage the classes: they will remain in the package com.github.rholder. However, I am changing the group ID and artifact names. Since guava-retrying was at version 2.0 when it was apparently abandoned, I will start releasing at version 3.0.
+I do not intend to repackage the classes: they will remain in the package com.github.rholder. However, I am changing the group ID and artifact names. Since guava-retrying was at version 2.0 when it was apparently abandoned, I will start releasing at version 3.0.
 
 If guava-retrying is ever revived, I will either abandon this project or simply continue diverging. I am not committing to maintaining compatibility with guava-retrying.
 

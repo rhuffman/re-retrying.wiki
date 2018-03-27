@@ -9,7 +9,7 @@ com.google.guava:guava:[10.+,)
 
 With this dependency, any project using guava-retrying will resolve Guava to the latest version available. Currently, that is Guava 23, and guava-retrying breaks when using that version of Guava at runtime.
 
-Of course, that is easliy fixed. However, the guava-retrying project has not had a commit since May 16, 2016 (over 16 months ago, as of the time of this writing). It currently has 37 open issues and 13 open pull requests. [https://github.com/rholder/guava-retrying/issues/57](One of the issues) is for the open-ended Guava dependency. 
+Of course, that is easliy fixed. However, the guava-retrying project has not had a commit since May 16, 2016 (over 16 months ago, as of the time of this writing). It currently has 37 open issues and 13 open pull requests. [One of the issues](https://github.com/rholder/guava-retrying/issues/57) is for the open-ended Guava dependency. 
 
 It appears the maintainer has abandoned the project, and attempted communication with him over the past month has yielded no results. Forking at this point seems to be the only option.
 
